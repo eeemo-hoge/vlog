@@ -16,7 +16,7 @@
 #### Techs
 i found weird tech ..
 seems i ordered when i was in psych ward but, no memory at all.
-I can see, read letters from 500m to 1000m away.
+I can see, read letters that 25m to 500m to maybe over 1km.
 <img src="2026/12/10/Images/Techs/1.webp" alt="Techs 1" width="300">
 <img src="2026/12/10/Images/Techs/2.webp" alt="Techs 2" width="300">
 <img src="2026/12/10/Images/Techs/3.webp" alt="Techs 3" width="300">
