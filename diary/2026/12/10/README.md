@@ -2,19 +2,27 @@
 
 ### contents
 today, i found a wired tech.
-[cam]{2026/12/10/Images/Techs/1.webp}
+
+![Cam](Images/Techs/1.webp)
+
 parents said, i orderd when i was in psych ward.
 i really totally do not remembering .. scary ..
 
+### Techs
+
+![Tech 2](Images/Techs/2.webp)
+![Tech 3](Images/Techs/3.webp)
 
 also i drink those.
-[drink]{2026/12/10/Images/Foods/1.webp}
-    this one for throat.
 
-[drink]{2026/12/10/Images/Foods/2.webp}
-    this is for brain.
+![Drink for throat](Images/Foods/1.webp)
+this one for throat.
 
-[drink]{2026/12/10/Images/Foods/4.webp}
-[drink]{2026/12/10/Images/Foods/5.webp}
-[drink]{2026/12/10/Images/Foods/6.webp}
-    this is for ..  anger .. 
+![Drink for brain](Images/Foods/2.webp)
+this is for brain.
+
+![Food 3](Images/Foods/3.webp)
+![Drink 4](Images/Foods/4.webp)
+![Drink 5](Images/Foods/5.webp)
+![Drink 6](Images/Foods/6.webp)
+this is for ..  anger ..
