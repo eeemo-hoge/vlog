@@ -7,9 +7,11 @@ This repo is bible of stoicizm that can be obtain from the internet source free.
 ## Archives index
 - Phylosophy/
     - Stoicizm
-        - Images
-        - Peoples/
-            - epictetous/
+    | 
+    --- []Images]{Images/musashi.jpeg}
+         | 
+         ---  Peoples/
+            - [epictetous/]{Peoples/epictetous/}
                 - Discourses and Selected Writings
                 - The Art of Living
             - Seneca/
