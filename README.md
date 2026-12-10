@@ -1,7 +1,6 @@
-# stoicizm philosophy starter pack.
+### personal repo but it is public
 
-![Miyamoto Musashi](images/musashi.jpeg)
+## overview
+This repository is a collection of my personal repositories that I have decided are okay to make public.
 
-This repo is bible of stoicizm that can be obtain from the internet source free.
-
-source : https://bdebooks.com/en/genres/stoicism/
+## book shelf links.
