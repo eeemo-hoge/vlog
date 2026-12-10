@@ -1,6 +1,6 @@
 # stoicizm philosophy starter pack.
 
-![Miyamoto Musashi](https://raw.githubusercontent.com/eeemo-hoge/Personal_public/main/Stoicizm/Images/musashi.jpeg)
+![Miyamoto Musashi](Images/musashi.jpeg)
 
 This repo is bible of stoicizm that can be obtain from the internet source free.
 
