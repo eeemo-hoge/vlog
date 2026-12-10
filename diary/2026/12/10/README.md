@@ -1,4 +1,4 @@
-## daily day 1 | date 20261212
+## diary day 1 | date 20261212
 
 ### contents
 today, i found a weird tech.
