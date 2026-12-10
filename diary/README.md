@@ -22,4 +22,13 @@ seems i ordered when i was in psych ward but, no memory at all.
 
 ### Books
 i into lacan lately.
+![Techs 1](2026/12/10/Images/Books/1.webp)
+![Techs 3](2026/12/10/Images/Techs/2.webp)
+![Techs 3](2026/12/10/Images/Techs/3.webp)
+![Techs 3](2026/12/10/Images/Techs/4.webp)
+![Techs 3](2026/12/10/Images/Techs/5.webp)
+![Techs 3](2026/12/10/Images/Techs/6.webp)
+![Techs 3](2026/12/10/Images/Techs/7.webp)
+![Techs 3](2026/12/10/Images/Techs/9.webp)
+
 
