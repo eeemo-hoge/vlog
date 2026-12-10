@@ -26,13 +26,13 @@ this is for ..  anger ..
 ### Books study.
 
 nutrition.
-![books]{Images/1.webp}
-![books]{Images/2.webp}
+![books](Images/Books/1.webp)
+![books](Images/Books/2.webp)
 c++
-![books]{Images/3.webp}
-![books]{Images/5.webp}
+![books](Images/Books/3.webp)
+![books](Images/Books/5.webp)
 lacan
-![books]{Images/6.webp}
-![books]{Images/7.webp}
+![books](Images/Books/6.webp)
+![books](Images/Books/7.webp)
 personal memo for lacan.
-![books]{Images/9.webp}
+![books](Images/Books/9.webp)
