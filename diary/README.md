@@ -12,6 +12,7 @@
 <img src="2026/12/10/Images/Foods/6.webp" alt="Foods 6" width="300">
 
 - i drink lemon for throt.
+  
 - cocoa for brain, gum for anger ..
 #### Techs
 i found weird tech ..
@@ -32,7 +33,7 @@ I can see and read letters that away from 25m to 500m. and over 1km to 2km.
 <img src="2026/12/10/Images/Books/4.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/5.webp" alt="Techs 3" width="300">
 
-- i into lacan lately.
+- I into lacan lately.
 <img src="2026/12/10/Images/Books/6.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/7.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/9.webp" alt="Techs 3" width="300">
