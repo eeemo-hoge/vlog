@@ -28,6 +28,7 @@ I can see and read letters that away from 25m to 500m. and over 1km to 2km.
 - learn nutrition
 <img src="2026/12/10/Images/Books/1.webp" alt="Techs 1" width="300">
 <img src="2026/12/10/Images/Books/2.webp" alt="Techs 3" width="300">
+
 - learn c++
 <img src="2026/12/10/Images/Books/3.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/4.webp" alt="Techs 3" width="300">
