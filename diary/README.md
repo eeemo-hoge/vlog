@@ -16,7 +16,7 @@
 #### Techs
 i found weird tech ..
 seems i ordered when i was in psych ward but, no memory at all.
-I can see and read letters that away from 25m to 500m. or maybe over 1km.
+I can see and read letters that away from 25m to 500m. and over 1km to 2km.
 <img src="2026/12/10/Images/Techs/1.webp" alt="Techs 1" width="300">
 <img src="2026/12/10/Images/Techs/2.webp" alt="Techs 2" width="300">
 <img src="2026/12/10/Images/Techs/3.webp" alt="Techs 3" width="300">
@@ -24,12 +24,12 @@ I can see and read letters that away from 25m to 500m. or maybe over 1km.
 
 #### Books
 learn nutrition
-<img src="2026/12/10/Images/Books/1.webp" alt="Techs 1" width="150">
-<img src="2026/12/10/Images/Books/2.webp" alt="Techs 3" width="150">
+<img src="2026/12/10/Images/Books/1.webp" alt="Techs 1" width="300">
+<img src="2026/12/10/Images/Books/2.webp" alt="Techs 3" width="300">
 learn c++
-<img src="2026/12/10/Images/Books/3.webp" alt="Techs 3" width="150">
-<img src="2026/12/10/Images/Books/4.webp" alt="Techs 3" width="150">
-<img src="2026/12/10/Images/Books/5.webp" alt="Techs 3" width="150">
+<img src="2026/12/10/Images/Books/3.webp" alt="Techs 3" width="300">
+<img src="2026/12/10/Images/Books/4.webp" alt="Techs 3" width="300">
+<img src="2026/12/10/Images/Books/5.webp" alt="Techs 3" width="300">
 
 i into lacan lately.
 <img src="2026/12/10/Images/Books/6.webp" alt="Techs 3" width="300">
