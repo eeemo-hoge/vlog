@@ -23,15 +23,16 @@ I can see and read letters that away from 25m to 500m. and over 1km to 2km.
 #### Videos
 
 #### Books
-learn nutrition
+
+- learn nutrition
 <img src="2026/12/10/Images/Books/1.webp" alt="Techs 1" width="300">
 <img src="2026/12/10/Images/Books/2.webp" alt="Techs 3" width="300">
-learn c++
+- learn c++
 <img src="2026/12/10/Images/Books/3.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/4.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/5.webp" alt="Techs 3" width="300">
 
-i into lacan lately.
+- i into lacan lately.
 <img src="2026/12/10/Images/Books/6.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/7.webp" alt="Techs 3" width="300">
 <img src="2026/12/10/Images/Books/9.webp" alt="Techs 3" width="300">
