@@ -22,7 +22,7 @@ I can see and read letters that away from 25m to 500m. and over 1km to 2km.
 <img src="2026/12/10/Images/Techs/2.webp" alt="Techs 2" width="300">
 <img src="2026/12/10/Images/Techs/3.webp" alt="Techs 3" width="300">
 #### Videos
-[links]{!https://www.twitch.tv/videos/2955125891}
+[links]{https://www.twitch.tv/videos/2955125891}
 #### Books
 
 - learn nutrition
