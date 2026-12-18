@@ -3,8 +3,7 @@
 ### date : 2026-12-10
 
 #### Foods
-
-<img src="2026/12/10/Images/Foods/1.webp" alt="Foods 1" width="300">
+[Images1]{!Images/books.webp}
 <img src="2026/12/10/Images/Foods/2.webp" alt="Foods 2" width="300">
 <img src="2026/12/10/Images/Foods/3.webp" alt="Foods 3" width="300">
 <img src="2026/12/10/Images/Foods/4.webp" alt="Foods 4" width="300">
