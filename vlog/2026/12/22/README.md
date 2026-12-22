@@ -1,16 +1,11 @@
-#### vlog
+# Vlog — December 22, 2026
 
-#### date : 2026-12-22
+## What I did
 
+I tidied up my room and spent some time thinking about how to make money around the clock. If you have any ideas—or a little to spare—my superego is listening.
 
-### what i did
-I organized my room.
-think abt how to make money 24/7.
-please give me some, my super ego.
+![Photo 1](Images/1.webp)
 
-<img src="Images/1.webp" alt=img 1" width="150">
-<img src="Images/2.webp" alt=img 1" width="150">
-<img src="Images/3.webp" alt=img 1" width="150">
+![Photo 2](Images/2.webp)
 
-
-
+![Photo 3](Images/3.webp)
