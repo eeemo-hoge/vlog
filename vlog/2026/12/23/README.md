@@ -18,3 +18,5 @@ i did not know that i am the type who have too much staborn ..
 and i know this certificate is not enough to get a job.
 but, i can hear your talk 400 yen a hour (jk).
 
+<img src="Images/認定心理士.webp" width="150" alt="認定心理士">
+
