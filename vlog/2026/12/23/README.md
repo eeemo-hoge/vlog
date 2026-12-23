@@ -15,3 +15,5 @@ i got only bachelor but, um studied psychology and i am happy to some extent.
 
 i did not know that i am the type who have too much thick born .. 
 
+and i know this certificate is not enough to get a job.
+but, i can hear your talk 400 yen a hour (jk).
