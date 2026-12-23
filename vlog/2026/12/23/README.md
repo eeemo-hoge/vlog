@@ -13,7 +13,7 @@ so i studied hard but couldnt pass and dignosed f 20.0.
 still struggle, deal with this but, better than past. 
 i got only bachelor but, um studied psychology and i am happy to some extent.
 
-i did not know that i am the type who have too much thick born .. 
+i did not know that i am the type who have too much staborn .. 
 
 and i know this certificate is not enough to get a job.
 but, i can hear your talk 400 yen a hour (jk).
