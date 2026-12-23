@@ -1,3 +1,6 @@
+
+[Images](../Images/bashoverdose.webp)
+[Images2](../Images/stoicizm_quote.webp)
 これらが私の最近のセットアップ。
 bashと金融を学び始めた。
 また、私は信仰深い人ではないが、あえて言えばストア派の意見を頭に置くようにしている。
