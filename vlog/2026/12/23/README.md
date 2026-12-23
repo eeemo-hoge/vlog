@@ -15,3 +15,5 @@ i got only bachelor but, um studied psychology and i am happy to some extent.
 
 i did not know that i am the type who have too much thick born .. 
 
+<img src="Images/認定心理士.webp" width="150" alt="認定心理士">
+
